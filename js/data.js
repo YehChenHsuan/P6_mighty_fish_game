@@ -1,12 +1,29 @@
 /**
- * ALICE ESL Phonics P6 - Mighty Fish 3D 海底探險題庫資料
+ * ALICE ESL Phonics P6 - 大魚吃小魚英文冒險題庫 (data.js)
  * 課本學習範圍：Page 04 - 12
- * 主題：Consonants (Nn, Vv, Xx, Zz) & CVC Word Families
+ * 主題：Consonants (Nn, Vv, Xx, Zz) & Pets
  */
 
-const P6_FISH_QUESTIONS = [
+window.BOOK_ID = "P6";
+const FISH_QUESTIONS = [
   {
     "id": "fish-qa-1",
+    "type": "QA",
+    "source": "ALICE ESL Phonics P6 Page 04 - 12",
+    "questionEn": "Do you have a pet?",
+    "questionZh": "你有一隻寵物嗎？",
+    "speechText": "Do you have a pet?",
+    "options": [
+      "Yes, I do.",
+      "No, I don't.",
+      "Yes, it dog."
+    ],
+    "correct": "Yes, I do.",
+    "audioFallback": "P6_flashcards_audios/P6_dog.mp3",
+    "theme": "Consonants (Nn, Vv, Xx, Zz) & Pets"
+  },
+  {
+    "id": "fish-qa-2",
     "type": "QA",
     "source": "ALICE ESL Phonics P6 Page 04 - 12",
     "questionEn": "Can the fox hide in the box?",
@@ -15,59 +32,43 @@ const P6_FISH_QUESTIONS = [
     "options": [
       "Yes, it can.",
       "No, it can't.",
-      "Yes, it six."
+      "Yes, it net."
     ],
     "correct": "Yes, it can.",
     "audioFallback": "P6_flashcards_audios/P6_fox.mp3",
-    "voiceType": "speech"
-  },
-  {
-    "id": "fish-qa-2",
-    "type": "QA",
-    "source": "ALICE ESL Phonics P6 Page 04 - 12",
-    "questionEn": "Can the vet help animals?",
-    "questionZh": "獸醫能幫助動物嗎？",
-    "speechText": "Can the vet help animals?",
-    "options": [
-      "Yes, he can.",
-      "No, he can't.",
-      "No, it van."
-    ],
-    "correct": "Yes, he can.",
-    "audioFallback": "P6_flashcards_audios/P6_vet.mp3",
-    "voiceType": "speech"
+    "theme": "Consonants (Nn, Vv, Xx, Zz) & Pets"
   },
   {
     "id": "fish-qa-3",
     "type": "QA",
     "source": "ALICE ESL Phonics P6 Page 04 - 12",
-    "questionEn": "Which word begins with Vv?",
-    "questionZh": "哪一個單字是 Vv 開頭？",
-    "speechText": "Which word begins with Vv?",
+    "questionEn": "Which word begins with Nn?",
+    "questionZh": "哪一個單字是 Nn 開頭？",
+    "speechText": "Which word begins with Nn?",
     "options": [
-      "van",
+      "nest",
       "fox",
-      "zebra"
+      "box"
     ],
-    "correct": "van",
-    "audioFallback": "P6_flashcards_audios/P6_van.mp3",
-    "voiceType": "speech"
+    "correct": "nest",
+    "audioFallback": "P6_flashcards_audios/P6_nest.mp3",
+    "theme": "Consonants (Nn, Vv, Xx, Zz) & Pets"
   },
   {
     "id": "fish-qa-4",
     "type": "QA",
     "source": "ALICE ESL Phonics P6 Page 04 - 12",
-    "questionEn": "Which word begins with Zz?",
-    "questionZh": "哪一個單字是 Zz 開頭？",
-    "speechText": "Which word begins with Zz?",
+    "questionEn": "Which word begins with Ff?",
+    "questionZh": "哪一個單字是 Ff 開頭？",
+    "speechText": "Which word begins with Ff?",
     "options": [
-      "zebra",
+      "fox",
       "nest",
-      "vase"
+      "bunny"
     ],
-    "correct": "zebra",
-    "audioFallback": "P6_flashcards_audios/P6_zebra.mp3",
-    "voiceType": "speech"
+    "correct": "fox",
+    "audioFallback": "P6_flashcards_audios/P6_fox.mp3",
+    "theme": "Consonants (Nn, Vv, Xx, Zz) & Pets"
   },
   {
     "id": "fish-qa-5",
@@ -79,41 +80,30 @@ const P6_FISH_QUESTIONS = [
     "options": [
       "box",
       "big",
-      "bed"
+      "dog"
     ],
     "correct": "box",
     "audioFallback": "P6_flashcards_audios/P6_box.mp3",
-    "voiceType": "speech"
+    "theme": "Consonants (Nn, Vv, Xx, Zz) & Pets"
   },
   {
     "id": "fish-qa-6",
     "type": "QA",
     "source": "ALICE ESL Phonics P6 Page 04 - 12",
-    "questionEn": "Which word rhymes with cat?",
-    "questionZh": "哪一個單字與 cat 押韻？",
-    "speechText": "Which word rhymes with cat?",
+    "questionEn": "Which word rhymes with pat?",
+    "questionZh": "哪一個單字與 pat 押韻？",
+    "speechText": "Which word rhymes with pat?",
     "options": [
-      "hat",
+      "mat",
       "pen",
       "dog"
     ],
-    "correct": "hat",
-    "audioFallback": "P6_flashcards_audios/P6_hat.mp3",
-    "voiceType": "speech"
+    "correct": "mat",
+    "audioFallback": "P6_flashcards_audios/P6_mat.mp3",
+    "theme": "Consonants (Nn, Vv, Xx, Zz) & Pets"
   }
 ];
 
 if (typeof window !== "undefined") {
-  window.P1_FISH_QUESTIONS = P6_FISH_QUESTIONS;
-  window.P6_FISH_QUESTIONS = P6_FISH_QUESTIONS;
-  window.P1_QUESTIONS_DATA = P6_FISH_QUESTIONS;
-  window.P6_QUESTIONS_DATA = P6_FISH_QUESTIONS;
-}
-
-if (typeof module !== "undefined" && module.exports) {
-  module.exports = {
-    P1_FISH_QUESTIONS: P6_FISH_QUESTIONS,
-    P6_FISH_QUESTIONS,
-    P1_QUESTIONS_DATA: P6_FISH_QUESTIONS
-  };
+  window.FISH_QUESTIONS = FISH_QUESTIONS;
 }
