@@ -1,0 +1,22 @@
+window.SENTENCES_AUDIO_MAP = {
+  "Do you have a pet?": "assets/audios/tts/fish_q_0_273e762f.mp3",
+  "Yes, I do.": "assets/audios/tts/fish_opt_0c83594a.mp3",
+  "No, I don't.": "assets/audios/tts/fish_opt_514cef70.mp3",
+  "Yes, it dog.": "assets/audios/tts/fish_opt_ea55b4f9.mp3",
+  "Can the fox hide in the box?": "assets/audios/tts/fish_q_1_dc9e6f22.mp3",
+  "Yes, it can.": "assets/audios/tts/fish_opt_9635b401.mp3",
+  "No, it can't.": "assets/audios/tts/fish_opt_9dcd6713.mp3",
+  "Yes, it net.": "assets/audios/tts/fish_opt_50ad480e.mp3",
+  "Which word begins with Nn?": "assets/audios/tts/fish_q_2_43f076ed.mp3",
+  "nest": "assets/audios/tts/fish_opt_99475e3e.mp3",
+  "fox": "assets/audios/tts/fish_opt_2b95d1f0.mp3",
+  "box": "assets/audios/tts/fish_opt_34be958a.mp3",
+  "Which word begins with Ff?": "assets/audios/tts/fish_q_3_df26cd7a.mp3",
+  "bunny": "assets/audios/tts/fish_opt_20ee80e6.mp3",
+  "Which word ends with sound x?": "assets/audios/tts/fish_q_4_9ff4b1fb.mp3",
+  "big": "assets/audios/tts/fish_opt_d861877d.mp3",
+  "dog": "assets/audios/tts/fish_opt_06d80eb0.mp3",
+  "Which word rhymes with pat?": "assets/audios/tts/fish_q_5_4d066258.mp3",
+  "mat": "assets/audios/tts/fish_opt_4a258d93.mp3",
+  "pen": "assets/audios/tts/fish_opt_03f00e8e.mp3"
+};
